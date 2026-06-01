@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <meta name="description" content="Rishikesh Portfolio">
+  <meta name="keywords" content="Portfolio, HTML, CSS, JavaScript">
+  <meta name="author" content="Rishikesh Chaurasiya">
+
+  <title>Rishikesh | Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<!-- Dark Mode -->
+<button id="theme-toggle">🌙</button>
+
+<div class="main-container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="profile">
+      <img src="image/pro.jpg" alt="Profile">
+      <h2>Rishikesh</h2>
+      <p>Full Stack Developer</p>
+    </div>
+
+    <div class="contact">
+
+      <div class="contact-box">
+        <h4>Email</h4>
+        <a href="mailto:rishikeshchaurasiya17@gmail.com">rishikesh@gmail.com</a>
+      </div>
+
+      <div class="contact-box">
+        <h4>Phone</h4>
+        <a href="tel:+916392853080">+91 6392853080</a>
+      </div>
+
+      <div class="contact-box">
+        <h4>Location</h4>
+        <p>Lucknow, India</p>
+      </div>
+
+      <!-- Social -->
+      <div class="social">
+
+        <a href="https//:www.linkedin.com/in/rishikesh-chaurasiya-4b7954299" target="_blank">
+          <img src="linkdin.png" alt="">
+        </a>
+
+        <a href="https://github.com" target="_blank">
+          <img src="git.png" alt="">
+        </a>
+
+        <a href="https://twitter.com" target="_blank">
+          <img src="twitter.png" alt="">
+        </a>
+
+      </div>
+
+    </div>
+
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Navbar -->
+    <nav>
+
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+
+     <a href="/html/resume-IBM.pdf" class="resume-btn" download>
+  Download Resume
+</a>
+
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home" data-aos="fade-up">
+
+      <div class="hero-text">
+
+        <h1>Hi, I'm <span>Rishikesh</span></h1>
+
+        <h2 id="typing"></h2>
+
+        <p>
+          Passionate Full Stack Developer skilled in
+          HTML, CSS, JavaScript, React & Django.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#projects" class="btn">
+            View Projects
+          </a>
+
+          <a href="resume.pdf" class="btn-outline" download>
+            Download CV
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" data-aos="fade-right">
+
+      <h2 class="heading">About Me</h2>
+      <div class="line"></div>
+
+      <p class="content">
+           Hi, I'm <span class="highlight">Rishikesh Chaurasiya</span>, a passionate 
+    <span class="highlight">Full Stack Developer</span> and B.Tech Computer Science student 
+    from Lucknow, India. I enjoy creating modern, responsive, and user-friendly 
+    web applications using technologies like HTML, CSS, JavaScript, React, and Django.Python
+      </p>
+
+      <p class="content">
+        I love building responsive and modern websites.
+      </p>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" data-aos="fade-up">
+
+      <h2 class="heading">Skills</h2>
+      <div class="line"></div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <img src="https://www.svgrepo.com/show/512355/html-124.svg">
+          <h3>HTML</h3>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://www.svgrepo.com/show/473577/css3.svg">
+          <h3>CSS</h3>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://www.svgrepo.com/show/372883/javascript.svg">
+          <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://www.svgrepo.com/show/503536/react.svg">
+          <h3>React</h3>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://www.svgrepo.com/show/512317/github-142.svg">
+          <h3>GitHub</h3>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://www.svgrepo.com/show/342317/typescript.svg">
+          <h3>TypeScript</h3>
+        </div>
+
+      </div>
+
+    </section>
+
+<!-- Education -->
+<section id="education" data-aos="fade-left">
+
+  <h2 class="heading">Education</h2>
+  <div class="line"></div>
+
+  <!-- B.Tech -->
+  <div class="edu-card">
+    <h3>B.Tech in Computer Science Engineering</h3>
+
+    <p>
+      <strong>College:</strong>
+      Babu Sunder Singh Institute of Management & Technology, Nigohan, Lucknow
+    </p>
+
+    <p>
+      <strong>University:</strong>
+      Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+    </p>
+
+    <p><strong>Duration:</strong> 2022 - 2026</p>
+
+    <p><strong>Status:</strong> Pursuing Final Year</p>
+
+    <p>
+      <strong>Skills Learned:</strong>
+      Java, Python, React, Django, SQL, HTML, CSS, JavaScript, AI Tools
+    </p>
+
+    <p>
+      <strong>Relevant Subjects:</strong>
+      Data Structures, DBMS, Web Development, Operating System
+    </p>
+  </div>
+
+  <!-- Intermediate -->
+  <div class="edu-card">
+    <h3>Intermediate (12th)</h3>
+
+    <p><strong>Stream:</strong> Science</p>
+
+    <p><strong>Board:</strong> UP Board</p>
+
+    <p><strong>Year:</strong> 2021 - 2022</p>
+
+    <p>
+      <strong>Main Subjects:</strong>
+      Physics, Chemistry, Mathematics
+    </p>
+  </div>
+
+</section>
+
+    <!-- Projects -->
+    <section id="projects" data-aos="zoom-in">
+
+      <h2 class="heading">Projects</h2>
+      <div class="line"></div>
+
+      <div class="project-grid">
+
+        <div class="project-card">
+          <h3>find tempreture</h3>
+          <p>Find any whear to get temp</p>
+
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JS,API</span>
+
+          <a href="https://weathin.netlify.app" class="project-btn">
+            Live Demo
+          </a>
+        </div>
+
+        <div class="project-card">
+          <h3>Weather App</h3>
+          <p>Weather forecast using API.</p>
+
+          <span>API</span>
+          <span>JavaScript</span>
+
+          <a href="https://getaayu.netlify.app" class="project-btn">
+            Live Demo
+          </a>
+        </div>
+
+      </div>
+      <div class="project-card">
+
+  <img src="image/mainpage.png" alt="Ecommerce Project">
+
+  <h3>Ecommerce Website</h3>
+
+  <p>
+    Full stack ecommerce online book shop Python , Django.
+  </p>
+
+  <a href="https://onlinebookshopclean-production.up.railway.app/" class="project-btn">Live Demo</a>
+  <a href="#">GitHub</a>
+
+</div>
+
+    </section>
+    <!-- Certificates Section -->
+<section id="certificates">
+
+  <h2 class="heading">Certificates</h2>
+  <div class="line"></div>
+
+  <div class="cert-grid">
+
+    <div class="cert-card">
+      <h3>HTML & CSS Certificate</h3>
+      <p>Completed responsive web design training.</p>
+      <a href="certificates/html-css.pdf" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="cert-card">
+      <h3>JavaScript Certificate</h3>
+      <p>Advanced JavaScript concepts and projects.</p>
+      <a href="certificates/javascript.pdf" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="cert-card">
+      <h3>React JS Certificate</h3>
+      <p>Component-based UI development.</p>
+      <a href="certificates/react.pdf" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="cert-card">
+      <h3>Django Certificate</h3>
+      <p>Backend development with Django framework.</p>
+      <a href="certificates/django.pdf" target="_blank">View Certificate</a>
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- Contact -->
+    <section id="contact" data-aos="fade-up">
+
+      <h2 class="heading">Contact Me</h2>
+      <div class="line"></div>
+
+      <form class="contact-form">
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="email" placeholder="Your Email">
+
+        <textarea rows="5" placeholder="Your Message"></textarea>
+
+        <button type="submit">
+          Send Message
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- Footer -->
+   <footer>
+
+  <div class="footer-content">
+
+    <!-- Profile Image -->
+    <div class="footer-profile">
+      <img src="image/pro.jpg" alt="Rishikesh">
+      <h3>Rishikesh Chaurasiya</h3>
+      <p>Frontend Developer</p>
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-links">
+
+      <a href="mailto:rishichaurasia@2006gmail.com" target="_blank">
+        📧 Email
+      </a>
+
+     <a href="https://www.linkedin.com/in/rishikesh-chaurasiya-4b7954299" target="_blank">
+  LinkedIn
+</a>
+
+      <a href="https://github.com/your-username" target="_blank">
+        💻 GitHub
+      </a>
+
+      <a href="https://instagram.com/your-profile" target="_blank">
+        📸 Instagram
+      </a>
+
+    </div>
+
+    <p class="copyright">
+      © 2026 Rishikesh Portfolio | All Rights Reserved
+    </p>
+
+  </div>
+
+</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- JS -->
+<script src="script.js"></script>
+<!-- Back to Top Button -->
+     <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/916392853080?text=Hello%20Rishikesh%20I%20visited%20your%20portfolio"
+   class="whatsapp-float"
+   target="_blank">
+   WhatsApp
+</a>
+
+  💬
+
+</a>
+<!--<button id="scrollTopBtn">↑</button>-->
+
+</body>
+</html>
